@@ -1,6 +1,6 @@
 # 德国找房监控器
 
-[English README](README.md)
+[English](README.md) · 简体中文 · [Deutsch](README.de.md)
 
 这是一个在本机运行、重视隐私和人工审批的德国找房监控项目。它扫描配置好的 ImmoScout 搜索页，可以接入部分平台经过验证的保存搜索提醒邮件，用 SQLite 对房源去重，并把通知排队发到 Telegram 或邮箱。可选的联系流程会生成不可篡改的草稿，但每一条发给房东的联系都必须先经过逐条人工审核和批准。
 

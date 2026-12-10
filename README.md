@@ -1,6 +1,6 @@
 # Germany Housing Monitor
 
-[中文说明](README.zh-CN.md)
+English · [简体中文](README.zh-CN.md) · [Deutsch](README.de.md)
 
 A privacy-first, local housing discovery monitor for Germany. It scans configured ImmoScout search pages, can ingest authenticated saved-search alerts from selected platforms, deduplicates listings in SQLite, and queues Telegram or email notifications. An optional contact workflow creates immutable drafts, but keeps every landlord contact behind per-listing review and approval.
 
